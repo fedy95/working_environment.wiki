@@ -1,0 +1,76 @@
+# SSH
+- ssh-keygen -t rsa -C "fedyi95@mail.ru" 
+- cat .ssh/id_rsa.pub 
+- https://github.com/settings/keys
+
+# development
+- sudo apt-get install nginx
+- sudo apt-get install git
+- sudo apt-get install ssh
+## apache
+   - sudo apt-get install apache2 apache2-utils apache2-dev
+   - sudo nano /etc/apache2/ports.conf (8080 8443)
+   - sudo a2enmod rewrite
+   - sudo a2enmod expires
+   - sudo systemctl restart apache2.service
+## mysql
+   - sudo apt-get install mysql-server mysql-client
+   - sudo mysql -uroot
+     - REVOKE ALL ON *.* FROM 'root'@'localhost';
+     - DROP USER 'root'@'localhost';
+     - FLUSH PRIVILEGES;
+     - CREATE USER 'root'@'localhost' IDENTIFIED BY 'rootroot';
+     - GRANT ALL PRIVILEGES ON *.* TO 'root'@'localhost';
+## php
+   - sudo add-apt-repository ppa:ondrej/php *(sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com --recv-keys E5267A6CD)*
+   - sudo apt-get update -y
+   - sudo apt-get install php7.1 php7.1-dev php7.1-common libapache2-mod-php7.1 php7.1-fpm php7.1-mysql php7.1-mbstring php7.1-readline php7.1-fpm php7.1-cli php7.1-curl php7.1-gd php7.1-xdebug php7.1-soap php7.1-curl php7.1-xsl php7.1-xml
+   - sudo nano /etc/php/7.1/mods-available/xdebug.ini
+     - `xdebug.remote_enable=1
+xdebug.idekey="PHPSTORM"
+xdebug.max_nesting_level=150
+xdebug.default_enable=1
+xdebug.remote_host=127.0.0.1
+xdebug.remote_port=9000
+xdebug.remote_handler=dbgp
+xdebug.remote_connect_back=1
+xdebug.remote_autostart=1`
+   - sudo systemctl restart apache2.service
+   - sudo a2enmod proxy_fcgi setenvif
+   - sudo a2enconf php7.1-fpm
+   - sudo nano /etc/php/7.1/apache2/php.ini
+     - `short_open_tag = On`
+   - sudo systemctl restart apache2.service
+
+# IDE
+- ## phpStorm
+     - sudo snap install phpstorm --classic
+- ## pyCharm
+     - sudo snap install pycharm-community --classic
+- ## webstorm
+     - sudo snap install webstorm --classic
+- ## brackets
+     - sudo add-apt-repository ppa:webupd8team/brackets
+     - sudo apt-get update
+     - sudo apt-get install brackets
+- ## visual code
+- ## nuclide
+- ## android studio
+
+## chrome
+- wget -q -O - https://dl-ssl.google.com/linux/linux_signing_key.pub | sudo apt-key add -
+- sudo sh -c 'echo "deb [arch=amd64] http://dl.google.com/linux/chrome/deb/ stable main" >> /etc/apt/sources.list.d/google-chrome.list'
+- sudo apt-get update
+- sudo apt-get install google-chrome-stable
+
+## doublecmd
+- sudo add-apt-repository ppa:alexx2000/doublecmd *(sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com --recv-keys BE35DEDD)*
+- sudo apt-get update
+- sudo apt-get install doublecmd-gtk
+
+## filezilla
+- sudo apt-get install filezilla
+
+## virtualbox
+- sudo apt-get install virtualbox
+
