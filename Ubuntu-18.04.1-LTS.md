@@ -1,12 +1,12 @@
-# SSH
-- ssh-keygen -t rsa -C "fedyi95@mail.ru" 
-- cat .ssh/id_rsa.pub 
-- https://github.com/settings/keys
-
 # development
 - sudo apt-get install nginx
 - sudo apt-get install git
 - sudo apt-get install ssh
+
+## SSH
+- ssh-keygen -t rsa -C "fedyi95@mail.ru" 
+- cat .ssh/id_rsa.pub 
+- https://github.com/settings/keys
 ## apache
    - sudo apt-get install apache2 apache2-utils apache2-dev
    - sudo nano /etc/apache2/ports.conf (8080 8443)
