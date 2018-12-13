@@ -21,6 +21,7 @@
      - FLUSH PRIVILEGES;
      - CREATE USER 'root'@'localhost' IDENTIFIED BY 'rootroot';
      - GRANT ALL PRIVILEGES ON \*.\* TO 'root'@'localhost';
+     - exit;
 ## php
    - sudo add-apt-repository ppa:ondrej/php *(sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com --recv-keys E5267A6CD)*
    - sudo apt-get update -y
