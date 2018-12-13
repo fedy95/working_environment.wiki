@@ -16,7 +16,7 @@
 ## mysql
    - sudo apt-get install mysql-server mysql-client
    - sudo mysql -uroot
-     - REVOKE ALL ON *.* FROM 'root'@'localhost';
+     - REVOKE ALL ON \*.\* FROM 'root'@'localhost';
      - DROP USER 'root'@'localhost';
      - FLUSH PRIVILEGES;
      - CREATE USER 'root'@'localhost' IDENTIFIED BY 'rootroot';
