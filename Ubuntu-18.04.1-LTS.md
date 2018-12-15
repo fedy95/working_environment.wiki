@@ -42,6 +42,8 @@
    - sudo nano /etc/php/7.1/apache2/php.ini
      - `short_open_tag = On`
    - sudo systemctl restart apache2.service
+## composer
+- sudo apt-get install composer -y
 
 # IDE
 - ## phpStorm
