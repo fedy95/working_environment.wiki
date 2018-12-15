@@ -42,6 +42,26 @@
    - sudo nano /etc/php/7.1/apache2/php.ini
      - `short_open_tag = On`
    - sudo systemctl restart apache2.service
+
+sudo apt-get update -y
+   - sudo apt-get install php7.2 php7.2-dev php7.2-common libapache2-mod-php7.2 php7.2-fpm php7.2-mysql php7.2-mbstring php7.2-readline php7.2-fpm php7.2-cli php7.2-curl php7.2-gd php7.2-xdebug php7.2-soap php7.2-curl php7.2-xsl php7.2-xml  -y
+   - sudo nano /etc/php/7.2/mods-available/xdebug.ini
+     - `xdebug.remote_enable=1`
+     - `xdebug.idekey="PHPSTORM"`
+     - `xdebug.max_nesting_level=150`
+     - `xdebug.default_enable=1`
+     - `xdebug.remote_host=127.0.0.1`
+     - `xdebug.remote_port=9000`
+     - `xdebug.remote_handler=dbgp`
+     - `xdebug.remote_connect_back=1`
+     - `xdebug.remote_autostart=1`
+   - sudo systemctl restart apache2.service
+   - sudo a2enmod proxy_fcgi setenvif
+   - sudo a2enconf php7.2-fpm
+   - sudo nano /etc/php/7.2/apache2/php.ini
+     - `short_open_tag = On`
+   - sudo systemctl restart apache2.service
+
 ## composer
 - sudo apt-get install composer -y
 
