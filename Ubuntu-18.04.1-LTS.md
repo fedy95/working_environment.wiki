@@ -1,20 +1,20 @@
 # development
-- sudo apt-get install nginx
-- sudo apt-get install git
-- sudo apt-get install ssh
+- sudo apt-get install nginx -y
+- sudo apt-get install git -y
+- sudo apt-get install ssh -y
 
 ## SSH
 - ssh-keygen -t rsa -C "fedyi95@mail.ru" 
 - cat .ssh/id_rsa.pub 
 - https://github.com/settings/keys
 ## apache
-   - sudo apt-get install apache2 apache2-utils apache2-dev
+   - sudo apt-get install apache2 apache2-utils apache2-dev -y
    - sudo nano /etc/apache2/ports.conf (8080 8443)
    - sudo a2enmod rewrite
    - sudo a2enmod expires
    - sudo systemctl restart apache2.service
 ## mysql
-   - sudo apt-get install mysql-server mysql-client
+   - sudo apt-get install mysql-server mysql-client -y
    - sudo mysql -uroot
      - REVOKE ALL ON \*.\* FROM 'root'@'localhost';
      - DROP USER 'root'@'localhost';
@@ -25,7 +25,7 @@
 ## php
    - sudo add-apt-repository ppa:ondrej/php *(sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com --recv-keys E5267A6CD)*
    - sudo apt-get update -y
-   - sudo apt-get install php7.1 php7.1-dev php7.1-common libapache2-mod-php7.1 php7.1-fpm php7.1-mysql php7.1-mbstring php7.1-readline php7.1-fpm php7.1-cli php7.1-curl php7.1-gd php7.1-xdebug php7.1-soap php7.1-curl php7.1-xsl php7.1-xml
+   - sudo apt-get install php7.1 php7.1-dev php7.1-common libapache2-mod-php7.1 php7.1-fpm php7.1-mysql php7.1-mbstring php7.1-readline php7.1-fpm php7.1-cli php7.1-curl php7.1-gd php7.1-xdebug php7.1-soap php7.1-curl php7.1-xsl php7.1-xml  -y
    - sudo nano /etc/php/7.1/mods-available/xdebug.ini
      - `xdebug.remote_enable=1
 xdebug.idekey="PHPSTORM"
