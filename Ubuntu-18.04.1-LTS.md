@@ -25,6 +25,8 @@
 ## php
    - sudo add-apt-repository ppa:ondrej/php *(sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com --recv-keys E5267A6CD)*
    - sudo apt-get update -y
+
+### 7.1
    - sudo apt-get install php7.1 php7.1-dev php7.1-common libapache2-mod-php7.1 php7.1-fpm php7.1-mysql php7.1-mbstring php7.1-readline php7.1-fpm php7.1-cli php7.1-curl php7.1-gd php7.1-xdebug php7.1-soap php7.1-curl php7.1-xsl php7.1-xml  -y
    - sudo nano /etc/php/7.1/mods-available/xdebug.ini
      - `xdebug.remote_enable=1`
@@ -43,7 +45,7 @@
      - `short_open_tag = On`
    - sudo systemctl restart apache2.service
 
-sudo apt-get update -y
+### 7.2
    - sudo apt-get install php7.2 php7.2-dev php7.2-common libapache2-mod-php7.2 php7.2-fpm php7.2-mysql php7.2-mbstring php7.2-readline php7.2-fpm php7.2-cli php7.2-curl php7.2-gd php7.2-xdebug php7.2-soap php7.2-curl php7.2-xsl php7.2-xml  -y
    - sudo nano /etc/php/7.2/mods-available/xdebug.ini
      - `xdebug.remote_enable=1`
