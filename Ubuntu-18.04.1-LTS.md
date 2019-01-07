@@ -1,3 +1,6 @@
+# VP reset
+- sudo rm -R ~/.config/VisualParadigm/
+
 # development
 - sudo apt-get install nginx -y
 - sudo apt-get install git -y
