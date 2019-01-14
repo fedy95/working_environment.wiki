@@ -10,6 +10,17 @@
 - ssh-keygen -t rsa -C "fedyi95@mail.ru" 
 - cat .ssh/id_rsa.pub 
 - https://github.com/settings/keys
+
+### Second account on machine
+- ssh-keygen -t rsa -C "fedyi95@mail.ru"
+  - Enter file in which to save the key (/home/fedorov/.ssh/id_rsa): /home/fedorov/.ssh/id_rsa_github
+  - Enter passphrase (empty for no passphrase): 
+  - Enter same passphrase again: 
+- ssh-add id_rsa_github
+- ssh-add -l
+- cat .ssh/id_rsa_github.pub
+- https://github.com/settings/keys
+
 ## apache
    - sudo apt-get install apache2 apache2-utils apache2-dev -y
    - sudo nano /etc/apache2/ports.conf (8080 8443)
