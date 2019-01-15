@@ -102,6 +102,10 @@
 - sudo apt-get update -y
 - sudo apt-get install google-chrome-stable -y
 
+## [NodeJS](https://github.com/nodesource/distributions/blob/master/README.md#installation-instructions)
+- curl -sL https://deb.nodesource.com/setup_11.x | sudo -E bash -
+- sudo apt-get install -y nodejs
+
 ## doublecmd
 - sudo add-apt-repository ppa:alexx2000/doublecmd *(sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com --recv-keys BE35DEDD)*
 - sudo apt-get update -y
