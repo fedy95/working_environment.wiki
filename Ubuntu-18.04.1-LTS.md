@@ -117,3 +117,8 @@
 ## virtualbox
 - sudo apt-get install virtualbox -y
 
+## teamviewer
+- sudo apt install gdebi-core
+- wget https://download.teamviewer.com/download/linux/teamviewer_amd64.deb
+- sudo gdebi teamviewer_amd64.deb
+- teamviewer
