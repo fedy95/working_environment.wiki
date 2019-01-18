@@ -1,0 +1,5 @@
+ 
+SonataCoreBundle
+SonataAdminBundle
+SonataFormatterBundle  
+FOSCKEditorBundle 
