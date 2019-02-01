@@ -122,3 +122,7 @@
 - wget https://download.teamviewer.com/download/linux/teamviewer_amd64.deb
 - sudo gdebi teamviewer_amd64.deb
 - teamviewer
+
+##brackets
+- sudo apt-get install snapd
+- sudo snap install brackets --classic
