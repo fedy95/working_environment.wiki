@@ -135,3 +135,7 @@
 - sudo add-apt-repository ppa:pinta-maintainers/pinta-stable
 - sudo apt-get update
 - sudo apt-get install pinta
+
+## shutter
+- sudo add-apt-repository ppa:ubuntuhandbook1/shutter
+- sudo apt install --install-recommends shutter
