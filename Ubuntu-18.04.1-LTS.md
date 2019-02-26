@@ -123,6 +123,11 @@
 - sudo gdebi teamviewer_amd64.deb
 - teamviewer
 
-##brackets
+## brackets
 - sudo apt-get install snapd
 - sudo snap install brackets --classic
+
+## [printa](https://pinta-project.com/pintaproject/pinta/howto/installing-pinta)
+- sudo add-apt-repository ppa:pinta-maintainers/pinta-stable
+- sudo apt-get update
+- sudo apt-get install pinta
