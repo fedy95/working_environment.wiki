@@ -78,6 +78,46 @@
      - `short_open_tag = On`
    - sudo systemctl restart apache2.service
 
+## oci8
+*PHP>=7.0, instantclient>=12.1.0.2.0, oci8>=2.0.12*
+
+Загрузить пакеты oracle [instantclient](https://www.oracle.com/technetwork/topics/linuxx86-64soft-092277.html)
+- instantclient-basic-linux.x64-12.2.0.1.0.zip;
+- iinstantclient-sdk-linux.x64-12.2.0.1.0.zip.
+
+- sudo -i
+- apt-get install php-pear build-essential libaio1
+- unzip instantclient-basic-linux.x64-12.2.0.1.0.zip
+- unzip instantclient-sdk-linux.x64-12.2.0.1.0.zip
+- mkdir /opt/oracle
+- mv /home/%user%/%Downloads%/instantclient_12_2/ /opt/oracle/
+- cd /opt/oracle/instantclient_12_2/
+- ln -s /opt/oracle/instantclient_12_2/libclntsh.so.12.1 - 
+  - /opt/oracle/instantclient_12_2/libclntsh.so
+- ln -s /opt/oracle/instantclient_12_2/libocci.so.12.1 
+  - /opt/oracle/instantclient_12_2/libocci.so
+- echo "/opt/oracle/instantclient_12_2" >> /etc/ld.so.conf.d/oracle-instantclient
+- pecl install oci8-2.2.0
+  - instantclient,/opt/oracle/instantclient_12_2
+
+- echo "extension = oci8.so" >> /etc/php/7.1/apache2/php.ini
+- echo "extension = oci8.so" >> /etc/php/7.1/fpm/php.ini
+- echo "extension = oci8.so" >> /etc/php/7.1/cli/php.ini
+- nano /etc/profile
+  - LD_LIBRARY_PATH=/opt/oracle/instantclient_12_2:$LD_LIBRARY_PATH
+  - PATH=/opt/oracle/instantclient_12_2:$PATH
+- nano /etc/environment
+  - LD_LIBRARY_PATH=/opt/oracle/instantclient_12_2:$LD_LIBRARY_PATH
+  - ORACLE_HOME=/opt/oracle/instantclient_12_2:$ORACLE_HOME
+- nano /etc/apache2/envvars
+  - export LD_LIBRARY_PATH=/opt/oracle/instantclient_12_2
+  - export ORACLE_HOME=/opt/oracle/instantclient_12_2
+- echo "/opt/oracle/instantclient_12_2" >> /etc/ld.so.conf.d/oracle-instantclient.conf
+- ldconfig
+- service php7.1-fpm restart
+- service apache2 restart
+- exit
+
 ## composer
 - sudo apt-get install composer -y
 
