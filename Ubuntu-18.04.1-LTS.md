@@ -133,8 +133,12 @@
      - sudo snap install pycharm-community --classic
 - ## webstorm
      - sudo snap install webstorm --classic
-- ## cLion
+- ## [cLion](https://www.jetbrains.com/clion/download/#section=linux)
+     - [guide](http://wiki.cs.huji.ac.il/wiki/Installing_CLion_on_Linux)
      - sudo apt install cmake gcc g++ clang
+     - sudo tar xfz ~/Downloads/CLion-*.tar.gz -C /opt
+     - cd /opt/clion-2018.3.4/bin/
+     - ./clion.sh
 - ## brackets
      - sudo add-apt-repository ppa:webupd8team/brackets
      - sudo apt-get update
