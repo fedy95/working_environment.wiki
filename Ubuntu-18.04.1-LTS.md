@@ -134,7 +134,6 @@
 - ## webstorm
      - sudo snap install webstorm --classic
 - ## cLion
-     - sudo snap install clion --classic
      - sudo apt install cmake gcc g++ clang
 - ## brackets
      - sudo add-apt-repository ppa:webupd8team/brackets
