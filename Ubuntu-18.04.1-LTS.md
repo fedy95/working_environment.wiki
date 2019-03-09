@@ -1,3 +1,5 @@
+- sudo apt-get install snapd
+
 # VMWare
 - sudo apt install open-vm-tools-desktop
 
@@ -131,6 +133,8 @@
      - sudo snap install pycharm-community --classic
 - ## webstorm
      - sudo snap install webstorm --classic
+- ## cLion
+     - sudo snap install clion --classic
 - ## brackets
      - sudo add-apt-repository ppa:webupd8team/brackets
      - sudo apt-get update
@@ -167,7 +171,6 @@
 - teamviewer
 
 ## brackets
-- sudo apt-get install snapd
 - sudo snap install brackets --classic
 
 ## [joxi](https://joxi.net/download/linux)
