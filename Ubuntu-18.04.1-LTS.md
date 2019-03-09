@@ -135,7 +135,7 @@
      - sudo snap install webstorm --classic
 - ## [cLion](https://www.jetbrains.com/clion/download/#section=linux)
      - [guide](http://wiki.cs.huji.ac.il/wiki/Installing_CLion_on_Linux)
-     - sudo apt install cmake gcc g++ clang
+     - sudo apt install cmake gcc g++ clang gcc-multilib
      - sudo tar xfz ~/Downloads/CLion-*.tar.gz -C /opt
      - cd /opt/clion-2018.3.4/bin/
      - ./clion.sh
