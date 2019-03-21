@@ -46,7 +46,7 @@
    - sudo apt-get update -y
 
 ### 7.1
-   - sudo apt-get install php7.1 php7.1-dev php7.1-common libapache2-mod-php7.1 php7.1-fpm php7.1-mysql php7.1-mbstring php7.1-readline php7.1-fpm php7.1-cli php7.1-curl php7.1-gd php7.1-xdebug php7.1-soap php7.1-curl php7.1-xsl php7.1-xml php7.1-intl php7.1-zip php7.1-curl -y
+   - sudo apt-get install php7.1 php7.1-dev php7.1-common libapache2-mod-php7.1 php7.1-fpm php7.1-mysql php7.1-mbstring php7.1-readline php7.1-fpm php7.1-cli php7.1-curl php7.1-gd php7.1-xdebug php7.1-soap php7.1-curl php7.1-xsl php7.1-xml php7.1-intl php7.1-zip php7.1-curl php7.1-apcu -y
    - sudo nano /etc/php/7.1/mods-available/xdebug.ini
      - `xdebug.remote_enable=1`
      - `xdebug.idekey="PHPSTORM"`
