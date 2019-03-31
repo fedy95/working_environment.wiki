@@ -152,6 +152,7 @@
      - sudo snap install phpstorm --classic
 - ## pyCharm
      - sudo snap install pycharm-community --classic
+     - sudo snap install pycharm-professional --classic
 - ## webstorm
      - sudo snap install webstorm --classic
 - ## [cLion](https://www.jetbrains.com/clion/download/#section=linux)
