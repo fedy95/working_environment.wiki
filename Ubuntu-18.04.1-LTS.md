@@ -153,7 +153,7 @@
 - ## pyCharm
      - sudo snap install pycharm-community --classic
      - sudo snap install pycharm-professional --classic
-  ### python
+  -  ### python
       - sudo apt install python3-venv
       - sudo apt install python-pip
       - pip install Flask
