@@ -153,6 +153,10 @@
 - ## pyCharm
      - sudo snap install pycharm-community --classic
      - sudo snap install pycharm-professional --classic
+  ### python
+      - sudo apt install python3-venv
+      - sudo apt install python-pip
+      - pip install Flask
 - ## webstorm
      - sudo snap install webstorm --classic
 - ## [cLion](https://www.jetbrains.com/clion/download/#section=linux)
