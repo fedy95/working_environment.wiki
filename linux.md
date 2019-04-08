@@ -140,22 +140,26 @@
 - mv composer.phar /usr/local/bin/composer 
 
 # IDE
-- ## [phpStorm](https://www.jetbrains.com/phpstorm/?fromMenu) [install from package](https://www.jetbrains.com/help/phpstorm/install-and-set-up-product.html)
+- ## [phpStorm](https://www.jetbrains.com/phpstorm/?fromMenu) 
+     - [install from package](https://www.jetbrains.com/help/phpstorm/install-and-set-up-product.html)
      - sudo snap install phpstorm --classic
-- ## [pyCharm](https://www.jetbrains.com/pycharm/?fromMenu) [install from package](https://www.jetbrains.com/help/pycharm/install-and-set-up-product.html)
+- ## [pyCharm](https://www.jetbrains.com/pycharm/?fromMenu)
+     - [install from package](https://www.jetbrains.com/help/pycharm/install-and-set-up-product.html)
      - sudo snap install pycharm-community --classic
      - sudo snap install pycharm-professional --classic
   -  ### python
       - sudo apt install python3-venv
       - sudo apt install python-pip
       - pip install Flask
-- ## [cLion](https://www.jetbrains.com/clion/?fromMen)[install from package](https://www.jetbrains.com/help/clion/install-and-set-up-product.html)
+- ## [cLion](https://www.jetbrains.com/clion/?fromMen)
+     - [install from package](https://www.jetbrains.com/help/clion/install-and-set-up-product.html)
      - [guide](http://wiki.cs.huji.ac.il/wiki/Installing_CLion_on_Linux)
      - sudo apt install cmake gcc g++ clang gcc-multilib
      - sudo tar xfz ~/Downloads/CLion-*.tar.gz -C /opt
      - cd /opt/clion-2018.3.4/bin/
      - ./clion.sh
-- ## [webstorm](https://www.jetbrains.com/webstorm/?fromMen) [install from package](https://www.jetbrains.com/help/webstorm/install-and-set-up-product.html)
+- ## [webstorm](https://www.jetbrains.com/webstorm/?fromMen)
+     - [install from package](https://www.jetbrains.com/help/webstorm/install-and-set-up-product.html)
      - sudo snap install webstorm --classic
 - ## brackets
      - sudo add-apt-repository ppa:webupd8team/brackets
