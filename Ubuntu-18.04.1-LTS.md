@@ -1,5 +1,3 @@
-- sudo apt-get install snapd
-
 # VMWare
 - sudo apt install open-vm-tools-desktop
 
@@ -7,9 +5,10 @@
 - sudo rm -R ~/.config/VisualParadigm/
 
 # development
-- apt-get install nginx -y
-- apt-get install git -y
-- apt-get install ssh -y
+- apt install snapd -y
+- apt install nginx -y
+- apt install git -y
+- apt install ssh -y
 
 ## SSH
 - ssh-keygen -t rsa -C "fedyi95@mail.ru" 
