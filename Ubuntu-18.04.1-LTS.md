@@ -215,3 +215,6 @@
 ## shutter
 - sudo add-apt-repository ppa:ubuntuhandbook1/shutter
 - sudo apt install --install-recommends shutter
+
+## gparted
+- sudo apt-get install gparted
