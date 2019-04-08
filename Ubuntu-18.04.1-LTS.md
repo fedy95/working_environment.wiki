@@ -128,11 +128,12 @@
   - ./configure --with-pdo-oci=instantclient,/opt/oracle/instantclient_12_2,12.2  
 - make 
 - make install 
-- nano /etc/php/7.1/cli/php.ini 
-- nano /etc/php/7.1/apache2/php.ini 
+- echo "extension = oci8.so" >> /etc/php/7.1/apache2/php.ini
+- echo "extension = oci8.so" >> /etc/php/7.1/fpm/php.ini
+- echo "extension = oci8.so" >> /etc/php/7.1/cli/php.ini
+- service php7.1-fpm restart
 - service apache2 restart
 
-    extension = pdo_oci.so 
 ## composer
 - install
   - sudo apt-get install composer -y
