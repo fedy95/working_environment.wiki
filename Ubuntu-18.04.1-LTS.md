@@ -60,6 +60,8 @@
    - a2enmod proxy_fcgi setenvif
    - a2enconf php7.1-fpm
    - nano /etc/php/7.1/apache2/php.ini
+   - nano /etc/php/7.1/cli/php.ini
+   - nano /etc/php/7.1/fpm/php.ini
      - `short_open_tag = On`
    - systemctl restart apache2.service
 
