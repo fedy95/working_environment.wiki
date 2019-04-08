@@ -177,7 +177,7 @@
 
 ## [NodeJS](https://github.com/nodesource/distributions/blob/master/README.md#installation-instructions)
 - curl -sL https://deb.nodesource.com/setup_11.x | sudo -E bash -
-- apt install -y nodejs
+- apt install nodejs -y
 
 ## doublecmd
 - add-apt-repository ppa:alexx2000/doublecmd *(sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com --recv-keys BE35DEDD)*
