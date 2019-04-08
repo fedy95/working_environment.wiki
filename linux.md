@@ -162,33 +162,33 @@
      - [install from package](https://www.jetbrains.com/help/webstorm/install-and-set-up-product.html)
      - sudo snap install webstorm --classic
 - ## brackets
-     - sudo add-apt-repository ppa:webupd8team/brackets
-     - sudo apt-get update
-     - sudo apt-get install brackets
+     - add-apt-repository ppa:webupd8team/brackets
+     - apt update
+     - apt install brackets
 - ## visual code
 - ## nuclide
 - ## android studio
 
 ## chrome
 - wget -q -O - https://dl-ssl.google.com/linux/linux_signing_key.pub | sudo apt-key add -
-- sudo sh -c 'echo "deb [arch=amd64] http://dl.google.com/linux/chrome/deb/ stable main" >> /etc/apt/sources.list.d/google-chrome.list'
-- sudo apt-get update -y
-- sudo apt-get install google-chrome-stable -y
+- sh -c 'echo "deb [arch=amd64] http://dl.google.com/linux/chrome/deb/ stable main" >> /etc/apt/sources.list.d/google-chrome.list'
+- apt update -y
+- apt install google-chrome-stable -y
 
 ## [NodeJS](https://github.com/nodesource/distributions/blob/master/README.md#installation-instructions)
 - curl -sL https://deb.nodesource.com/setup_11.x | sudo -E bash -
-- sudo apt-get install -y nodejs
+- apt install -y nodejs
 
 ## doublecmd
-- sudo add-apt-repository ppa:alexx2000/doublecmd *(sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com --recv-keys BE35DEDD)*
-- sudo apt-get update -y
-- sudo apt-get install doublecmd-gtk -y
+- add-apt-repository ppa:alexx2000/doublecmd *(sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com --recv-keys BE35DEDD)*
+- apt update -y
+- apt install doublecmd-gtk -y
 
 ## filezilla
-- sudo apt-get install filezilla -y
+- apt install filezilla -y
 
 ## virtualbox
-- sudo apt-get install virtualbox -y
+- apt install virtualbox -y
 
 ## teamviewer
 - sudo apt install gdebi-core
@@ -200,17 +200,17 @@
 - sudo snap install brackets --classic
 
 ## [joxi](https://joxi.net/download/linux)
-- sudo gdebi joxi-amd64.deb
+- gdebi joxi-amd64.deb
 - joxi
 
 ## [_printa_](https://pinta-project.com/pintaproject/pinta/howto/installing-pinta)
-- sudo add-apt-repository ppa:pinta-maintainers/pinta-stable
-- sudo apt-get update
-- sudo apt-get install pinta
+- add-repository ppa:pinta-maintainers/pinta-stable
+- apt update
+- apt install pinta
 
 ## shutter
-- sudo add-apt-repository ppa:ubuntuhandbook1/shutter
-- sudo apt install --install-recommends shutter
+- add-apt-repository ppa:ubuntuhandbook1/shutter
+- apt install --install-recommends shutter
 
 ## gparted
-- sudo apt-get install gparted
+- apt install gparted
