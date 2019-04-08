@@ -26,14 +26,14 @@
 - https://github.com/settings/keys
 
 ## apache
-   - sudo apt-get install apache2 apache2-utils apache2-dev -y
-   - sudo nano /etc/apache2/ports.conf (8080 8443)
-   - sudo a2enmod rewrite
-   - sudo a2enmod expires
-   - sudo systemctl restart apache2.service
+   - apt install apache2 apache2-utils apache2-dev -y
+   - nano /etc/apache2/ports.conf (8080 8443)
+   - a2enmod rewrite
+   - a2enmod expires
+   - systemctl restart apache2.service
 ## mysql
-   - sudo apt-get install mysql-server mysql-client -y
-   - sudo mysql -uroot
+   - apt install mysql-server mysql-client -y
+   - mysql -uroot
      - REVOKE ALL ON \*.\* FROM 'root'@'localhost';
      - DROP USER 'root'@'localhost';
      - FLUSH PRIVILEGES;
