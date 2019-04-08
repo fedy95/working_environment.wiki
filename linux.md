@@ -140,9 +140,9 @@
 - mv composer.phar /usr/local/bin/composer 
 
 # IDE
-- ## phpStorm [download](https://www.jetbrains.com/phpstorm/?fromMenu)
+- ## [phpStorm](https://www.jetbrains.com/phpstorm/?fromMenu)
      - sudo snap install phpstorm --classic
-- ## pyCharm [download](https://www.jetbrains.com/pycharm/?fromMenu)
+- ## [pyCharm](https://www.jetbrains.com/pycharm/?fromMenu)
      - sudo snap install pycharm-community --classic
      - sudo snap install pycharm-professional --classic
   -  ### python
@@ -155,7 +155,7 @@
      - sudo tar xfz ~/Downloads/CLion-*.tar.gz -C /opt
      - cd /opt/clion-2018.3.4/bin/
      - ./clion.sh
-- ## webstorm
+- ## [webstorm](https://www.jetbrains.com/webstorm/?fromMen)
      - sudo snap install webstorm --classic
 - ## brackets
      - sudo add-apt-repository ppa:webupd8team/brackets
