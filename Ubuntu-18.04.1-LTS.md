@@ -7,9 +7,9 @@
 - sudo rm -R ~/.config/VisualParadigm/
 
 # development
-- sudo apt-get install nginx -y
-- sudo apt-get install git -y
-- sudo apt-get install ssh -y
+- apt-get install nginx -y
+- apt-get install git -y
+- apt-get install ssh -y
 
 ## SSH
 - ssh-keygen -t rsa -C "fedyi95@mail.ru" 
