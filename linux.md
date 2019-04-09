@@ -149,7 +149,7 @@
      - sudo snap install pycharm-professional --classic
   -  ### python
       - sudo apt install python3-venv
-      - sudo apt install python-pip
+      - sudo apt install python3-pip (sudo apt install python-pip)
       - pip install Flask
 - ## [cLion](https://www.jetbrains.com/clion/?fromMen)
      - [install from package](https://www.jetbrains.com/help/clion/install-and-set-up-product.html)
