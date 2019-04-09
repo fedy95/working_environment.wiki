@@ -155,6 +155,12 @@
      - [install from package](https://www.jetbrains.com/help/clion/install-and-set-up-product.html)
      - [guide](http://wiki.cs.huji.ac.il/wiki/Installing_CLion_on_Linux)
      - sudo apt install cmake gcc g++ clang gcc-multilib libgtest-dev
+     - ### Google tests
+       - sudo apt install libgtest-dev
+       - cd /usr/src/gtest
+       - sudo cmake CMakeLists.txt
+       - sudo make
+       - sudo cp *.a /usr/lib
      - sudo tar xfz ~/Downloads/CLion-*.tar.gz -C /opt
      - cd /opt/clion-2018.3.4/bin/
      - ./clion.sh
