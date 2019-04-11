@@ -1,7 +1,9 @@
 # VMWare
 - apt install build-essential
 - apt install open-vm-tools-desktop
-
+- https://www.vmware.com/products/workstation-player.html
+- chmod +x ~/Downloads/VMware-Player*
+- sudo ~/Downloads/VMware-Player*
 # VP reset
 - sudo rm -R ~/.config/VisualParadigm/
 
