@@ -1,5 +1,6 @@
 # VMWare
-- sudo apt install open-vm-tools-desktop
+- apt install build-essential
+- apt install open-vm-tools-desktop
 
 # VP reset
 - sudo rm -R ~/.config/VisualParadigm/
