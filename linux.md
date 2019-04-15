@@ -210,7 +210,7 @@
 - sudo snap install brackets --classic
 
 ## [joxi](https://joxi.net/download/linux)
-- gdebi joxi-amd64.deb
+- sudo gdebi joxi-amd64.deb 
 - joxi
 
 ## [_printa_](https://pinta-project.com/pintaproject/pinta/howto/installing-pinta)
