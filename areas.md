@@ -1,0 +1,12 @@
+- сети для самых маленьких https://habr.com/ru/post/147996/
+- mysql, postgres, oracle производительность, оптимизация https://habr.com/ru/company/mailru/blog/248845/
+	- MySQL и Mongo
+	- PostgrSQL и CouchDB
+	- memcached
+- nginx vs apache2
+- git
+- тестирование fitness, codexception (googletest, pythontest)
+- python flask
+- паттерны проектирования
+- алгоритмы сортировки
+- алгоритмы деревья
