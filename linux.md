@@ -224,3 +224,6 @@
 
 ## gparted
 - apt install gparted
+
+## tmux
+ - apt install tmux
