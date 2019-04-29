@@ -44,8 +44,6 @@
      - CREATE USER 'root'@'localhost' IDENTIFIED BY 'rootroot';
      - GRANT ALL PRIVILEGES ON \*.\* TO 'root'@'localhost';
      - exit
-   - (?) apt install mysql-utilities
-   - apt-get install -y phpmyadmin
 ## php
    - add-apt-repository ppa:ondrej/php *(apt-key adv --keyserver hkp://keyserver.ubuntu.com --recv-keys 14AA40EC0831756756D7F66C4F4EA0AAE5267A6C)*
    - apt update -y
