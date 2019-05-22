@@ -45,19 +45,15 @@
      - GRANT ALL PRIVILEGES ON \*.\* TO 'root'@'localhost';
      - exit
    - update default charset
-     - nano /etc/my.cnf
+     - nano /etc/mysql/mysql.conf.d/mysqld.cnf
 ```
-[client]
-default-character-set=utf8
-
-[mysql]
-default-character-set=utf8
-
+...
 [mysqld]
-collation-server = utf8_unicode_ci
-init-connect='SET NAMES utf8'
-character-set-server = utf8
+character-set-server=utf8
+collation-server=utf8_general_ci
+...
 ```
+      - /etc/init.d/mysql restart
 ## php
    - add-apt-repository ppa:ondrej/php *(apt-key adv --keyserver hkp://keyserver.ubuntu.com --recv-keys 14AA40EC0831756756D7F66C4F4EA0AAE5267A6C)*
    - apt update -y
