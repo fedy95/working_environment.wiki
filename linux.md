@@ -45,7 +45,7 @@
      - GRANT ALL PRIVILEGES ON \*.\* TO 'root'@'localhost';
      - exit
    - update default charset
-     - /etc/my.cnf
+     - nano /etc/my.cnf
 ```
 
 [client]
