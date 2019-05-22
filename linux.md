@@ -133,7 +133,6 @@ collation-server=utf8_general_ci
 - ldconfig
 - service php7.1-fpm restart
 - service apache2 restart
-- exit
 
 ## PDO_OCI
 - git clone -b PHP-7.#.# https://github.com/php/php-src && cd php-src 
