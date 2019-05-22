@@ -105,12 +105,11 @@ collation-server=utf8_general_ci
 - instantclient-basic-linux.x64-12.2.0.1.0.zip;
 - iinstantclient-sdk-linux.x64-12.2.0.1.0.zip.
 
-- sudo -i
 - apt-get install php-pear build-essential libaio1
 - unzip instantclient-basic-linux.x64-12.2.0.1.0.zip
 - unzip instantclient-sdk-linux.x64-12.2.0.1.0.zip
 - mkdir /opt/oracle
-- mv /home/fedorov/Downloads/instantclient_12_2/ /opt/oracle/
+- mv /home/ifedorov/Downloads/instantclient_12_2/ /opt/oracle/
 - cd /opt/oracle/instantclient_12_2/
 - ln -s /opt/oracle/instantclient_12_2/libclntsh.so.12.1 /opt/oracle/instantclient_12_2/libclntsh.so
 - ln -s /opt/oracle/instantclient_12_2/libocci.so.12.1 /opt/oracle/instantclient_12_2/libocci.so
