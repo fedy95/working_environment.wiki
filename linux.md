@@ -47,7 +47,6 @@
    - update default charset
      - nano /etc/my.cnf
 ```
-
 [client]
 default-character-set=utf8
 
