@@ -136,7 +136,7 @@ collation-server=utf8_general_ci
 
 ## PDO_OCI
 - git clone -b PHP-7.#.# https://github.com/php/php-src && cd php-src 
-- cd php-src/ext/pdo_oci
+- cd ext/pdo_oci
 - phpize
   - ./configure --with-pdo-oci=instantclient,/opt/oracle/instantclient_12_2,12.2  
 - make 
