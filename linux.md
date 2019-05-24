@@ -13,6 +13,7 @@
 - apt install nginx -y
 - apt install git -y
 - apt install ssh -y
+- snap install postman
 
 ## SSH
 - ssh-keygen -t rsa -C "fedy95@protonmail.com" 
@@ -160,8 +161,12 @@ collation-server=utf8_general_ci
      - sudo snap install pycharm-community --classic
      - sudo snap install pycharm-professional --classic
   -  ### python
-      - sudo apt install python3-venv
-      - sudo apt install python3-pip (sudo apt install python-pip)
+      - apt install python3
+      - update-alternatives --install /usr/bin/python python /usr/bin/python3
+
+
+      - apt install python3-venv
+      - apt install python3-pip (sudo apt install python-pip)
       - pip install Flask
 - ## [cLion](https://www.jetbrains.com/clion/?fromMen)
      - [install from package](https://www.jetbrains.com/help/clion/install-and-set-up-product.html)
