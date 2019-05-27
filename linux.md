@@ -48,12 +48,12 @@
 
 ### [Second account on machine](https://gist.github.com/jexchan/2351996)
 - ssh-keygen -t rsa -C "fedy95@protonmail.com"
-  - Enter file in which to save the key (/home/fedorov/.ssh/id_rsa): /home/fedorov/.ssh/id_rsa_github
+  - Enter file in which to save the key (/home/ifedorov/.ssh/id_rsa): /home/ifedorov/.ssh/id_rsa_github_fedy95
   - Enter passphrase (empty for no passphrase): 
   - Enter same passphrase again: 
-- ssh-add id_rsa_github
+- ssh-add id_rsa_github_fedy95
 - ssh-add -l
-- cat .ssh/id_rsa_github.pub
+- cat .ssh/id_rsa_github_fedy95.pub
 - https://github.com/settings/keys
 
 ## apache
