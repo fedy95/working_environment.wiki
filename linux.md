@@ -1,28 +1,28 @@
-- https://github.com/fedy95/working_environment/wiki/linux#vp-reset
-- https://github.com/fedy95/working_environment/wiki/linux#development
-- https://github.com/fedy95/working_environment/wiki/linux#ssh
-- https://github.com/fedy95/working_environment/wiki/linux#apache
-- https://github.com/fedy95/working_environment/wiki/linux#mysql
-- https://github.com/fedy95/working_environment/wiki/linux#php
-- https://github.com/fedy95/working_environment/wiki/linux#oci8
-- https://github.com/fedy95/working_environment/wiki/linux#pdo_oci
-- https://github.com/fedy95/working_environment/wiki/linux#composer
-- https://github.com/fedy95/working_environment/wiki/linux#ide
-  - https://github.com/fedy95/working_environment/wiki/linux#phpstorm
-  - https://github.com/fedy95/working_environment/wiki/linux#pycharm
-  - https://github.com/fedy95/working_environment/wiki/linux#clion
-  - https://github.com/fedy95/working_environment/wiki/linux#webstorm
-  - https://github.com/fedy95/working_environment/wiki/linux#brackets
-  - https://github.com/fedy95/working_environment/wiki/linux#visual-code
-  - https://github.com/fedy95/working_environment/wiki/linux#atom
-  - https://github.com/fedy95/working_environment/wiki/linux#nuclide
-  - https://github.com/fedy95/working_environment/wiki/linux#android-studio
-- https://github.com/fedy95/working_environment/wiki/linux#nodejs
-- https://github.com/fedy95/working_environment/wiki/linux#filezilla
+- [Visual Paradigm](https://github.com/fedy95/working_environment/wiki/linux#vp-reset)
+- [development](https://github.com/fedy95/working_environment/wiki/linux#development)
+- [ssh](https://github.com/fedy95/working_environment/wiki/linux#ssh)
+- [apache](https://github.com/fedy95/working_environment/wiki/linux#apache)
+- [mysql](https://github.com/fedy95/working_environment/wiki/linux#mysql)
+- [php](https://github.com/fedy95/working_environment/wiki/linux#php)
+  - [oci8](https://github.com/fedy95/working_environment/wiki/linux#oci8)
+  - [pdo_oci](https://github.com/fedy95/working_environment/wiki/linux#pdo_oci)
+- [composer](https://github.com/fedy95/working_environment/wiki/linux#composer)
+- [ide](https://github.com/fedy95/working_environment/wiki/linux#ide)
+  - [phpstorm](https://github.com/fedy95/working_environment/wiki/linux#phpstorm)
+  - [pycharm](https://github.com/fedy95/working_environment/wiki/linux#pycharm)
+  - [clion](https://github.com/fedy95/working_environment/wiki/linux#clion)
+  - [webstorm](https://github.com/fedy95/working_environment/wiki/linux#webstorm)
+  - [brackets](https://github.com/fedy95/working_environment/wiki/linux#brackets)
+  - [visual code](https://github.com/fedy95/working_environment/wiki/linux#visual-code)
+  - [atom](https://github.com/fedy95/working_environment/wiki/linux#atom)
+  - [nuclide](https://github.com/fedy95/working_environment/wiki/linux#nuclide)
+  - [android studio](https://github.com/fedy95/working_environment/wiki/linux#android-studio)
+- [nodejs](https://github.com/fedy95/working_environment/wiki/linux#nodejs)
+- [filezilla](https://github.com/fedy95/working_environment/wiki/linux#filezilla)
 - VM
-  - https://github.com/fedy95/working_environment/wiki/linux#vmware
-  - https://github.com/fedy95/working_environment/wiki/linux#virtualbox
-- https://github.com/fedy95/working_environment/wiki/linux#teamviewer
+  - [vmware](https://github.com/fedy95/working_environment/wiki/linux#vmware)
+  - [virtualbox](https://github.com/fedy95/working_environment/wiki/linux#virtualbox)
+- [teamviewer](https://github.com/fedy95/working_environment/wiki/linux#teamviewer)
 
 # VMWare
 - apt install build-essential
@@ -106,7 +106,7 @@ collation-server=utf8_general_ci
      - `short_open_tag = On`
    - systemctl restart apache2.service
 
-## oci8
+### oci8
 *PHP>=7.0, instantclient>=12.1.0.2.0, oci8>=2.0.12*
 
 Загрузить пакеты oracle [instantclient](https://www.oracle.com/technetwork/topics/linuxx86-64soft-092277.html)
@@ -142,7 +142,7 @@ collation-server=utf8_general_ci
 - service php7.1-fpm restart
 - service apache2 restart
 
-## PDO_OCI
+### PDO_OCI
 - git clone -b PHP-7.#.# https://github.com/php/php-src && cd php-src 
 - cd ext/pdo_oci
 - phpize
