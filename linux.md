@@ -47,6 +47,13 @@
 - https://github.com/settings/keys
 
 ### [Second account on machine](https://gist.github.com/jexchan/2351996)
+- nano config 
+```
+Host github.com       
+HostName github.com
+User git
+IdentityFile ~/.ssh/id_rsa_github
+```
 - ssh-keygen -t rsa -C "fedy95@protonmail.com"
   - Enter file in which to save the key (/home/ifedorov/.ssh/id_rsa): /home/ifedorov/.ssh/id_rsa_github_fedy95
   - Enter passphrase (empty for no passphrase): 
