@@ -1,3 +1,29 @@
+- https://github.com/fedy95/working_environment/wiki/linux#vp-reset
+- https://github.com/fedy95/working_environment/wiki/linux#development
+- https://github.com/fedy95/working_environment/wiki/linux#ssh
+- https://github.com/fedy95/working_environment/wiki/linux#apache
+- https://github.com/fedy95/working_environment/wiki/linux#mysql
+- https://github.com/fedy95/working_environment/wiki/linux#php
+- https://github.com/fedy95/working_environment/wiki/linux#oci8
+- https://github.com/fedy95/working_environment/wiki/linux#pdo_oci
+- https://github.com/fedy95/working_environment/wiki/linux#composer
+- https://github.com/fedy95/working_environment/wiki/linux#ide
+  - https://github.com/fedy95/working_environment/wiki/linux#phpstorm
+  - https://github.com/fedy95/working_environment/wiki/linux#pycharm
+  - https://github.com/fedy95/working_environment/wiki/linux#clion
+  - https://github.com/fedy95/working_environment/wiki/linux#webstorm
+  - https://github.com/fedy95/working_environment/wiki/linux#brackets
+  - https://github.com/fedy95/working_environment/wiki/linux#visual-code
+  - https://github.com/fedy95/working_environment/wiki/linux#atom
+  - https://github.com/fedy95/working_environment/wiki/linux#nuclide
+  - https://github.com/fedy95/working_environment/wiki/linux#android-studio
+- https://github.com/fedy95/working_environment/wiki/linux#nodejs
+- https://github.com/fedy95/working_environment/wiki/linux#filezilla
+- VM
+  - https://github.com/fedy95/working_environment/wiki/linux#vmware
+  - https://github.com/fedy95/working_environment/wiki/linux#virtualbox
+- https://github.com/fedy95/working_environment/wiki/linux#teamviewer
+
 # VMWare
 - apt install build-essential
 - apt install open-vm-tools-desktop
@@ -79,25 +105,6 @@ collation-server=utf8_general_ci
    - nano /etc/php/7.1/fpm/php.ini
      - `short_open_tag = On`
    - systemctl restart apache2.service
-
-### 7.2
-   - sudo apt-get install php7.2 php7.2-dev php7.2-common libapache2-mod-php7.2 php7.2-fpm php7.2-mysql php7.2-mbstring php7.2-readline php7.2-fpm php7.2-cli php7.2-curl php7.2-gd php7.2-xdebug php7.2-soap php7.2-curl php7.2-xsl php7.2-xml php7.2-intl php7.2-zip -y
-   - sudo nano /etc/php/7.2/mods-available/xdebug.ini
-     - `xdebug.remote_enable=1`
-     - `xdebug.idekey="PHPSTORM"`
-     - `xdebug.max_nesting_level=150`
-     - `xdebug.default_enable=1`
-     - `xdebug.remote_host=127.0.0.1`
-     - `xdebug.remote_port=9000`
-     - `xdebug.remote_handler=dbgp`
-     - `xdebug.remote_connect_back=1`
-     - `xdebug.remote_autostart=1`
-   - sudo systemctl restart apache2.service
-   - sudo a2enmod proxy_fcgi setenvif
-   - sudo a2enconf php7.2-fpm
-   - sudo nano /etc/php/7.2/apache2/php.ini
-     - `short_open_tag = On`
-   - sudo systemctl restart apache2.service
 
 ## oci8
 *PHP>=7.0, instantclient>=12.1.0.2.0, oci8>=2.0.12*
@@ -198,20 +205,9 @@ collation-server=utf8_general_ci
 - ## nuclide
 - ## android studio
 
-## chrome
-- wget -q -O - https://dl-ssl.google.com/linux/linux_signing_key.pub | sudo apt-key add -
-- sh -c 'echo "deb [arch=amd64] http://dl.google.com/linux/chrome/deb/ stable main" >> /etc/apt/sources.list.d/google-chrome.list'
-- apt update -y
-- apt install google-chrome-stable -y
-
 ## [NodeJS](https://github.com/nodesource/distributions/blob/master/README.md#installation-instructions)
 - curl -sL https://deb.nodesource.com/setup_11.x | sudo -E bash -
 - apt install nodejs -y
-
-## doublecmd
-- add-apt-repository ppa:alexx2000/doublecmd *(sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com --recv-keys BE35DEDD)*
-- apt update -y
-- apt install doublecmd-gtk -y
 
 ## filezilla
 - apt install filezilla -y
@@ -224,25 +220,3 @@ collation-server=utf8_general_ci
 - wget https://download.teamviewer.com/download/linux/teamviewer_amd64.deb
 - sudo gdebi teamviewer_amd64.deb
 - teamviewer
-
-## brackets
-- sudo snap install brackets --classic
-
-## [joxi](https://joxi.net/download/linux)
-- sudo gdebi joxi-amd64.deb 
-- joxi
-
-## [_printa_](https://pinta-project.com/pintaproject/pinta/howto/installing-pinta)
-- add-repository ppa:pinta-maintainers/pinta-stable
-- apt update
-- apt install pinta
-
-## shutter
-- add-apt-repository ppa:ubuntuhandbook1/shutter
-- apt install --install-recommends shutter
-
-## gparted
-- apt install gparted
-
-## tmux
- - apt install tmux
