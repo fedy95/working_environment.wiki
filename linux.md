@@ -53,7 +53,7 @@
   - Enter same passphrase again: 
 - ssh-add id_rsa_github_fedy95
 - ssh-add -l
-- cat .ssh/id_rsa_github_fedy95.pub
+- cat id_rsa_github_fedy95.pub
 - https://github.com/settings/keys
 
 ## apache
