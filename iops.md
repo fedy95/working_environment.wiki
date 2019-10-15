@@ -1,3 +1,6 @@
+- [smart](https://ru.wikipedia.org/wiki/S.M.A.R.T.)
+
+### disks
 - [ssd 850 evo](https://www.samsung.com/ru/memory-storage/850-evo-sata-3-2-5-inch-ssd/MZ-75E500BW/)
 
 ```
