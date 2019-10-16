@@ -49,32 +49,97 @@ sda               5,15        21,11       179,79    2056201   17514944
 ```
 
 ```
-fedy95@vm-kde:~/Downloads$ fio --randrepeat=1 --ioengine=libaio --direct=1 --gtod_reduce=1 --name=fiotest --filename=fiotest --bs=4k --iodepth=64 --size=4G --readwrite=randrw --rwmixread=75
-fiotest: (g=0): rw=randrw, bs=(R) 4096B-4096B, (W) 4096B-4096B, (T) 4096B-4096B, ioengine=libaio, iodepth=64
+
+READ
+test: (g=0): rw=randread, bs=(R) 4096B-4096B, (W) 4096B-4096B, (T) 4096B-4096B, ioengine=libaio, iodepth=1
 fio-3.1
 Starting 1 process
-fiotest: Laying out IO file (1 file / 4096MiB)
-Jobs: 1 (f=1): [m(1)][100.0%][r=53.5MiB/s,w=17.6MiB/s][r=13.7k,w=4506 IOPS][eta 00m:00s]
-fiotest: (groupid=0, jobs=1): err= 0: pid=119927: Tue Oct 15 21:34:52 2019
-   read: IOPS=13.0k, BW=50.9MiB/s (53.4MB/s)(3070MiB/60281msec)
-   bw (  KiB/s): min=47000, max=56728, per=99.87%, avg=52081.67, stdev=1648.62, samples=120
-   iops        : min=11750, max=14182, avg=13020.32, stdev=412.16, samples=120
-  write: IOPS=4357, BW=17.0MiB/s (17.8MB/s)(1026MiB/60281msec)
-   bw (  KiB/s): min=15576, max=18728, per=99.87%, avg=17405.26, stdev=617.25, samples=120
-   iops        : min= 3894, max= 4682, avg=4351.21, stdev=154.33, samples=120
-  cpu          : usr=0.21%, sys=95.93%, ctx=472436, majf=0, minf=7
-  IO depths    : 1=0.1%, 2=0.1%, 4=0.1%, 8=0.1%, 16=0.1%, 32=0.1%, >=64=100.0%
+Jobs: 1 (f=1): [r(1)][100.0%][r=32.3MiB/s,w=0KiB/s][r=8268,w=0 IOPS][eta 00m:00s]
+test: (groupid=0, jobs=1): err= 0: pid=122682: Wed Oct 16 22:21:03 2019
+   read: IOPS=8811, BW=34.4MiB/s (36.1MB/s)(4096MiB/118995msec)
+   bw (  KiB/s): min=30192, max=40240, per=99.95%, avg=35229.27, stdev=1763.29, samples=237
+   iops        : min= 7548, max=10060, avg=8807.19, stdev=440.79, samples=237
+  cpu          : usr=0.19%, sys=48.28%, ctx=1052057, majf=0, minf=12
+  IO depths    : 1=100.0%, 2=0.0%, 4=0.0%, 8=0.0%, 16=0.0%, 32=0.0%, >=64=0.0%
      submit    : 0=0.0%, 4=100.0%, 8=0.0%, 16=0.0%, 32=0.0%, 64=0.0%, >=64=0.0%
-     complete  : 0=0.0%, 4=100.0%, 8=0.0%, 16=0.0%, 32=0.0%, 64=0.1%, >=64=0.0%
-     issued rwt: total=785920,262656,0, short=0,0,0, dropped=0,0,0
-     latency   : target=0, window=0, percentile=100.00%, depth=64
+     complete  : 0=0.0%, 4=100.0%, 8=0.0%, 16=0.0%, 32=0.0%, 64=0.0%, >=64=0.0%
+     issued rwt: total=1048576,0,0, short=0,0,0, dropped=0,0,0
+     latency   : target=0, window=0, percentile=100.00%, depth=1
 
 Run status group 0 (all jobs):
-   READ: bw=50.9MiB/s (53.4MB/s), 50.9MiB/s-50.9MiB/s (53.4MB/s-53.4MB/s), io=3070MiB (3219MB), run=60281-60281msec
-  WRITE: bw=17.0MiB/s (17.8MB/s), 17.0MiB/s-17.0MiB/s (17.8MB/s-17.8MB/s), io=1026MiB (1076MB), run=60281-60281msec
+   READ: bw=34.4MiB/s (36.1MB/s), 34.4MiB/s-34.4MiB/s (36.1MB/s-36.1MB/s), io=4096MiB (4295MB), run=118995-118995msec
 
 Disk stats (read/write):
-  sda: ios=784589/262270, merge=2/45, ticks=1024/4608, in_queue=103140, util=98.95%
+  sda: ios=1047688/63, merge=0/45, ticks=0/1168, in_queue=107692, util=89.68%
+
+---
+test: (g=0): rw=randread, bs=(R) 4096B-4096B, (W) 4096B-4096B, (T) 4096B-4096B, ioengine=libaio, iodepth=32
+fio-3.1
+Starting 1 process
+Jobs: 1 (f=1): [r(1)][98.4%][r=72.6MiB/s,w=0KiB/s][r=18.6k,w=0 IOPS][eta 00m:01s]
+test: (groupid=0, jobs=1): err= 0: pid=122670: Wed Oct 16 22:18:35 2019
+   read: IOPS=17.5k, BW=68.5MiB/s (71.8MB/s)(4096MiB/59825msec)
+   bw (  KiB/s): min=64598, max=75840, per=99.87%, avg=70015.66, stdev=2106.89, samples=119
+   iops        : min=16149, max=18960, avg=17503.76, stdev=526.76, samples=119
+  cpu          : usr=0.17%, sys=96.33%, ctx=485623, majf=0, minf=39
+  IO depths    : 1=0.1%, 2=0.1%, 4=0.1%, 8=0.1%, 16=0.1%, 32=100.0%, >=64=0.0%
+     submit    : 0=0.0%, 4=100.0%, 8=0.0%, 16=0.0%, 32=0.0%, 64=0.0%, >=64=0.0%
+     complete  : 0=0.0%, 4=100.0%, 8=0.0%, 16=0.0%, 32=0.1%, 64=0.0%, >=64=0.0%
+     issued rwt: total=1048576,0,0, short=0,0,0, dropped=0,0,0
+     latency   : target=0, window=0, percentile=100.00%, depth=32
+
+Run status group 0 (all jobs):
+   READ: bw=68.5MiB/s (71.8MB/s), 68.5MiB/s-68.5MiB/s (71.8MB/s-71.8MB/s), io=4096MiB (4295MB), run=59825-59825msec
+
+Disk stats (read/write):
+  sda: ios=1045069/37, merge=1/27, ticks=768/1820, in_queue=96144, util=99.01%
+
+WRITE
+---
+test: (g=0): rw=randwrite, bs=(R) 4096B-4096B, (W) 4096B-4096B, (T) 4096B-4096B, ioengine=libaio, iodepth=1
+fio-3.1
+Starting 1 process
+Jobs: 1 (f=1): [w(1)][100.0%][r=0KiB/s,w=34.2MiB/s][r=0,w=8755 IOPS][eta 00m:00s]
+test: (groupid=0, jobs=1): err= 0: pid=122634: Wed Oct 16 22:16:30 2019
+  write: IOPS=8387, BW=32.8MiB/s (34.4MB/s)(4096MiB/125019msec)
+   bw (  KiB/s): min=26826, max=45808, per=99.98%, avg=33542.22, stdev=3166.00, samples=250
+   iops        : min= 6706, max=11452, avg=8385.51, stdev=791.51, samples=250
+  cpu          : usr=0.35%, sys=48.10%, ctx=1051728, majf=0, minf=7
+  IO depths    : 1=100.0%, 2=0.0%, 4=0.0%, 8=0.0%, 16=0.0%, 32=0.0%, >=64=0.0%
+     submit    : 0=0.0%, 4=100.0%, 8=0.0%, 16=0.0%, 32=0.0%, 64=0.0%, >=64=0.0%
+     complete  : 0=0.0%, 4=100.0%, 8=0.0%, 16=0.0%, 32=0.0%, 64=0.0%, >=64=0.0%
+     issued rwt: total=0,1048576,0, short=0,0,0, dropped=0,0,0
+     latency   : target=0, window=0, percentile=100.00%, depth=1
+
+Run status group 0 (all jobs):
+  WRITE: bw=32.8MiB/s (34.4MB/s), 32.8MiB/s-32.8MiB/s (34.4MB/s-34.4MB/s), io=4096MiB (4295MB), run=125019-125019msec
+
+Disk stats (read/write):
+  sda: ios=0/1047612, merge=0/235, ticks=0/2968, in_queue=114444, util=89.29%
+
+---
+test: (g=0): rw=randwrite, bs=(R) 4096B-4096B, (W) 4096B-4096B, (T) 4096B-4096B, ioengine=libaio, iodepth=32
+fio-3.1
+Starting 1 process
+test: Laying out IO file (1 file / 4096MiB)
+Jobs: 1 (f=1): [w(1)][100.0%][r=0KiB/s,w=50.3MiB/s][r=0,w=12.9k IOPS][eta 00m:00s]
+test: (groupid=0, jobs=1): err= 0: pid=122484: Wed Oct 16 22:12:33 2019
+  write: IOPS=11.6k, BW=45.2MiB/s (47.4MB/s)(4096MiB/90644msec)
+   bw (  KiB/s): min=17552, max=58344, per=99.88%, avg=46215.79, stdev=7380.50, samples=181
+   iops        : min= 4388, max=14586, avg=11553.81, stdev=1845.13, samples=181
+  cpu          : usr=0.45%, sys=81.22%, ctx=866040, majf=0, minf=9
+  IO depths    : 1=0.1%, 2=0.1%, 4=0.1%, 8=0.1%, 16=0.1%, 32=100.0%, >=64=0.0%
+     submit    : 0=0.0%, 4=100.0%, 8=0.0%, 16=0.0%, 32=0.0%, 64=0.0%, >=64=0.0%
+     complete  : 0=0.0%, 4=100.0%, 8=0.0%, 16=0.0%, 32=0.1%, 64=0.0%, >=64=0.0%
+     issued rwt: total=0,1048576,0, short=0,0,0, dropped=0,0,0
+     latency   : target=0, window=0, percentile=100.00%, depth=32
+
+Run status group 0 (all jobs):
+  WRITE: bw=45.2MiB/s (47.4MB/s), 45.2MiB/s-45.2MiB/s (47.4MB/s-47.4MB/s), io=4096MiB (4295MB), run=90644-90644msec
+
+Disk stats (read/write):
+  sda: ios=2/1050913, merge=0/46527, ticks=100/82328, in_queue=227244, util=98.33%
+
 ```
 
 
