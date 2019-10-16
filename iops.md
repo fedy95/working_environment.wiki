@@ -2,7 +2,7 @@
 
 disks
 - [ssd 850 evo](https://www.samsung.com/ru/memory-storage/850-evo-sata-3-2-5-inch-ssd/MZ-75E500BW/)
-
+- [ssd 970 pro](https://www.samsung.com/ru/memory-storage/850-evo-sata-3-2-5-inch-ssd/MZ-75E500BW/)
 ```
 fedy95@vm-kde:~/Work$ sudo smartctl -a /dev/sda
 smartctl 6.6 2016-05-31 r4324 [x86_64-linux-4.18.0-20-generic] (local build)
