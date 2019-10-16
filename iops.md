@@ -51,6 +51,8 @@ sda               5,15        21,11       179,79    2056201   17514944
 ```
 
 READ
+fio --randrepeat=1 --ioengine=libaio --direct=1 --gtod_reduce=1 --name=test --filename=test --bs=4k --iodepth=1 --size=4G --readwrite=randread
+
 test: (g=0): rw=randread, bs=(R) 4096B-4096B, (W) 4096B-4096B, (T) 4096B-4096B, ioengine=libaio, iodepth=1
 fio-3.1
 Starting 1 process
@@ -73,6 +75,7 @@ Disk stats (read/write):
   sda: ios=1047688/63, merge=0/45, ticks=0/1168, in_queue=107692, util=89.68%
 
 ---
+fio --randrepeat=1 --ioengine=libaio --direct=1 --gtod_reduce=1 --name=test --filename=test --bs=4k --iodepth=32 --size=4G --readwrite=randread
 test: (g=0): rw=randread, bs=(R) 4096B-4096B, (W) 4096B-4096B, (T) 4096B-4096B, ioengine=libaio, iodepth=32
 fio-3.1
 Starting 1 process
@@ -96,6 +99,8 @@ Disk stats (read/write):
 
 WRITE
 ---
+fio --randrepeat=1 --ioengine=libaio --direct=1 --gtod_reduce=1 --name=test --filename=test --bs=4k --iodepth=1 --size=4G --readwrite=randwrite 
+
 test: (g=0): rw=randwrite, bs=(R) 4096B-4096B, (W) 4096B-4096B, (T) 4096B-4096B, ioengine=libaio, iodepth=1
 fio-3.1
 Starting 1 process
@@ -118,6 +123,8 @@ Disk stats (read/write):
   sda: ios=0/1047612, merge=0/235, ticks=0/2968, in_queue=114444, util=89.29%
 
 ---
+fio --randrepeat=1 --ioengine=libaio --direct=1 --gtod_reduce=1 --name=test --filename=test --bs=4k --iodepth=32 --size=4G --readwrite=randwrite
+
 test: (g=0): rw=randwrite, bs=(R) 4096B-4096B, (W) 4096B-4096B, (T) 4096B-4096B, ioengine=libaio, iodepth=32
 fio-3.1
 Starting 1 process
